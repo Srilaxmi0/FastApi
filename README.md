@@ -31,14 +31,4 @@ Update database URL in database.py**
 
 uvicorn main:app --reload
 
-**Open Swagger docs: http://127.0.0.1:8000/docs
-**
 
-**Endpoints
-Method	Endpoint	Description**
-GET	/	Welcome message
-GET	/products	Get all products
-GET	/products/{id}	Get product by ID
-POST	/products	Add a new product
-PUT	/products/{id}	Update a product
-DELETE	/products/{id}	Delete a product
